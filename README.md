@@ -1,8 +1,8 @@
 # Memory Allocation and Management Simulator
 
-**Student Name:** Naik Pashayev
-**Student ID:** 13148
-**Course:** Spring 2026 Principles of Operating Systems
+**Student Name:** Naik Pashayev<br>
+**Student ID:** 13148<br>
+**Course:** Spring 2026 Principles of Operating Systems<br>
 **CRN:** 20981
 
 ---
